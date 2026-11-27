@@ -1,0 +1,5 @@
+"TestType","t_stat","df","P_value","Conclusion"
+"One-sample (mu=10)",1.8011,NA,"7.245e-02","N.S."
+"Independent (M vs F)",2.062,NA,"3.987e-02","**Sig."
+"Paired (G1-G2)",-1.9648,NA,"5.014e-02","N.S."
+"Independent (GP vs MS)",0.9555,NA,"3.431e-01","N.S."

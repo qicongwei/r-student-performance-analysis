@@ -1,0 +1,6 @@
+"Factor","F_stat","P_value","Conclusion"
+"MotherJob(Mjob)",3.7545,"5.195e-03","**Sig."
+"FatherJob(Fjob)",1.3029,"2.683e-01","N.S."
+"TravelTime",1.8398,"1.394e-01","N.S."
+"StudyTime",1.7278,"1.607e-01","N.S."
+"Sex*School Interaction",0.7511,"3.867e-01","N.S."

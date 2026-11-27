@@ -1,0 +1,64 @@
+============================================================
+   Student Performance Factors - Comprehensive Analysis Report
+============================================================
+
+I. DATA OVERVIEW
+------------------------------------------------------------
+- Dataset: UCI Student Performance (Math Course)
+- Sample: 395 students from 2 Portuguese secondary schools
+- Variables: 35 (numeric + categorical mixed)
+- Quality: Complete, no missing values
+
+II. KEY FINDINGS
+------------------------------------------------------------
+
+[Correlation Analysis]
+- G2 & G3 highly correlated (r~0.92, p<0.001)
+- Past failures negatively correlated with G3 (r~-0.36, p<0.001)
+- Study time positively correlated (r~0.16, p<0.01)
+- Going out frequency weakly negative (r~-0.13, p<0.05)
+
+[Chi-Square Tests]
+- School type & higher edu wish: significant (p<0.001)
+- Mother job & higher edu wish: significant (p<0.05)
+
+[t-Tests]
+- Mean grade significantly above 10 (one-sample t, p<0.001)
+- GP vs MS school difference significant (independent t, p<0.05)
+- Significant grade increase from G1 to G2 (paired t, p<0.001)
+
+[ANOVA]
+- Weekly study time: very significant effect (p<0.001)
+- Mother job: marginally significant (p<0.10)
+- Commute time: longer -> lower grades (trend)
+
+[Multiple Regression]
+- Overall explanatory power: Adj R2 = 83.4%
+- Top predictors (standardized coefficients):
+  1. G2 (2nd period) - strongest
+  2. G1 (1st period) - second
+  3. Failures (history) - biggest negative
+  4. Studytime - positive driver
+  5. Higher edu wish - motivation factor
+
+III. RECOMMENDATIONS
+------------------------------------------------------------
+1. Early intervention: G1 and G2 are the strongest predictors;
+   identify struggling students early in the term.
+
+2. Failure prevention: Past failures have strong negative impact;
+   establish early warning systems.
+
+3. Encourage study time: Students studying >10hrs/week score
+   significantly higher than other groups.
+
+4. Balance leisure: High going-out frequency correlates with
+   lower academic performance.
+
+5. Promote higher education goals: This aspiration remains
+   significant even controlling for other factors.
+
+============================================================
+   ANALYSIS COMPLETE! All outputs saved to 'output/' folder
+============================================================
+

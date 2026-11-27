@@ -1,0 +1,7 @@
+"Variable","W_statistic","P_value","IsNormal"
+"G3",0.9287,"8.836e-13","No"
+"studytime",0.8342,"6.546e-20","No"
+"absences",0.6668,"4.14e-27","No"
+"age",0.9106,"1.589e-14","No"
+"famrel",0.8302,"3.906e-20","No"
+"goout",0.91,"1.413e-14","No"
